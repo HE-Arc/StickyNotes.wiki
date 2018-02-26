@@ -8,7 +8,7 @@ __Sticky Notes__ est une application web qui permet de partager des notes, sous 
 
 - Gestion de __sticky notes__ sur un __chalkboard__
   - Création/Modification/Suppression
-  - Contenu : texte/image/_vidéo_/_autres_
+  - Contenu : texte/image/_vidéo_/_autres_ (url ou local)
 
 - Gestion de __chalkboards__
   - Création/Modification/Suppression
@@ -26,6 +26,8 @@ __Sticky Notes__ est une application web qui permet de partager des notes, sous 
 ## Architecture
 
 ### Maquette
+
+![maquette](https://i.imgur.com/blWHsXY.jpg)
 
 ### Base de données
 
